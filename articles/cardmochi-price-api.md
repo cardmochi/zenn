@@ -3,7 +3,7 @@ title: "日本版ポケカ・ワンピースカードの相場を円で返す AP
 emoji: "🃏"
 type: "tech"
 topics: ["api", "pokemon", "onepiece", "javascript", "openapi"]
-published: false
+published: true
 ---
 
 ポケモンカードとワンピースカードゲームの**日本版**の相場を、円で JSON として返す API「CardMochi Price API」を公開しました。無料プランは 1 日 1,000 リクエストまで使えます。
